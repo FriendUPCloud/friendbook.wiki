@@ -8,8 +8,6 @@
 
 2. **Install and Build FriendUP**
 
-   _Installation Instructions for FriendUP:_
-   ------------------------------------------
    1. Clone the FriendUP repository:
       ```
       git clone https://github.com/friendupcloud/friendup
